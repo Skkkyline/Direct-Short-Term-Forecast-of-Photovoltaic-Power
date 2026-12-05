@@ -1,0 +1,6 @@
+﻿图号,建议图题,用途,来源文件
+图1,f6 场站 60 min 区间预测结果,主案例站点，出力规模较大，适合作为正文主图,f6_fig_quantile_60min_2023-04-08.png
+图2,f9 场站 60 min 区间预测结果,大容量场站，强波动案例，展示区间预测在高出力下的表现,f9_fig_quantile_60min_2023-03-28.png
+图3,f3 或 f4 强波动日区间预测结果,突出 ERA5 无法完全捕捉分钟级云遮挡，作为引出卫星云图的案例,f3_fig_quantile_60min_2023-04-15.png / f4_fig_quantile_60min_2023-04-07.png
+图4,不同预测步长下点预测 nRMSE 对比,展示 Persistence、历史功率、地面气象、ERA5 的消融对比,由 plot_chinese_figures.py 生成
+图5,不确定性指标随预测步长变化,展示 PICP/PINAW 与预测步长的关系,由 plot_chinese_figures.py 生成
